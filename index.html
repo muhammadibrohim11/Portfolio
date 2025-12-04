@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <title>MuhammadIbrohim — Portfolio</title>
+  <style>
+    :root{
+      --bg:#0f1724; --card:#0b1220; --accent:#06b6d4; --muted:#9aa4b2; --glass: rgba(255,255,255,0.03);
+      --radius:16px; --maxw:1100px;
+      color-scheme: dark;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; background:linear-gradient(180deg,#071226 0%, #081226 60%); color:#e6eef6}
+    .wrap{max-width:var(--maxw);margin:40px auto;padding:28px}
+
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#7c3aed);display:grid;place-items:center;font-weight:700}
+    nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-weight:600}
+    nav a:hover{color:var(--accent)}
+
+    .hero{display:grid;grid-template-columns:1fr 360px;gap:28px;margin-top:28px;align-items:center}
+    .card{background:var(--card);padding:20px;border-radius:var(--radius);box-shadow:0 6px 18px rgba(2,6,23,0.6);}
+    .intro h1{margin:0;font-size:30px}
+    .intro p{color:var(--muted);line-height:1.5;margin-top:8px}
+    .cta{margin-top:16px}
+    .btn{display:inline-block;padding:10px 14px;border-radius:12px;background:linear-gradient(90deg,var(--accent),#7c3aed);color:#02111a;text-decoration:none;font-weight:700}
+
+    .profile{display:flex;flex-direction:column;align-items:center;text-align:center;padding:26px}
+    .avatar{width:160px;height:160px;border-radius:18px;background:linear-gradient(180deg,#0b1622,#0d1b2a);display:grid;place-items:center;font-size:42px;font-weight:700;color:var(--accent);margin-bottom:12px}
+    .meta{color:var(--muted);font-weight:600}
+
+    .projects{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px}
+    .project{padding:16px;border-radius:12px;background:linear-gradient(180deg,rgba(255,255,255,0.02),var(--glass));min-height:140px}
+    .project h3{margin:0 0 6px 0}
+    .project p{margin:0;color:var(--muted);font-size:14px}
+
+    .skills{margin-top:22px;display:flex;gap:8px;flex-wrap:wrap}
+    .skill{background:rgba(255,255,255,0.03);padding:8px 12px;border-radius:999px;font-weight:700;color:var(--muted)}
+
+    footer{margin-top:28px;text-align:center;color:var(--muted);font-size:14px}
+
+    /* Responsive */
+    @media (max-width:980px){.hero{grid-template-columns:1fr;}.projects{grid-template-columns:repeat(2,1fr)}.profile{padding:18px}.wrap{margin:24px}}
+    @media (max-width:560px){.projects{grid-template-columns:1fr}nav a{margin-left:10px}}
+
+    /* small helpers */
+    .muted{color:var(--muted)}
+    .row{display:flex;gap:12px;align-items:center}
+    .link{color:var(--accent);text-decoration:none;font-weight:700}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo">WD</div>
+        <div>
+          <div style="font-weight:800">Web designer</div>
+          <div style="font-size:12px;color:var(--muted)"></div>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="card intro">
+        <h1>Hello, I am a web designer and programmer.</h1>
+        <p>I work with HTML and CSS, create responsive websites, and love design. You can get my work and design ideas.</p>
+        <div class="cta">
+          <a class="btn" href="#projects">View projects</a>
+        </div>
+
+        <div class="skills">
+          <span class="skill">HTML</span>
+          <span class="skill">CSS</span>
+          <span class="skill">Responsive</span>
+          <span class="skill">Figma dizayn</span>
+        </div>
+      </div>
+
+      <aside class="card profile">
+        <div class="avatar">MI</div>
+        <div style="font-weight:800">Mukhammad Ibrokhim</div>
+        <div class="meta">Bokiev_0255</div>
+        <div style="margin-top:12px;color:var(--muted);font-size:14px">
+          web designer
+        </div>
+      </aside>
+    </section>
+
+    <section id="projects" class="projects">
+      <div class="project card">
+        <h3>Project 1 — Simple Landing</h3>
+        <p>Responsive landing page. Standards with HTML & CSS. Role: design + code.</p>
+      </div>
+      <div class="project card">
+        <h3>Project 2 — Portfolio Mockup</h3>
+        <p>Portfolio page. Grid layout and adaptive design.</p>
+      </div>
+      <div class="project card">
+        <h3>Project 3 — Mini Game UI</h3>
+        <p>UI element and menu for the game interface.
+        </p>
+    </div>
+
+    </section>
+
+    <section id="about" style="margin-top:22px" class="card">
+      <h2>About me</h2>
+      <p class="muted">Hello! I'm Mukhammad Ibrokhim. I am in the 9th grade and I am very interested in design and programming. Currently I work mainly with HTML and CSS, I aim to become a great web developer.
+I like to create innovative, modern UI/UX designs and develop my portfolio site.
+
+In my free time I am engaged in graphic design, car games and technology. I never get tired of learning and am always interested in something new.</p>
+    </section>
+
+    <section id="contact" style="margin-top:18px" class="card">
+      <h2>Contact</h2>
+      <p class="muted"><i class="fa-solid fa-envelope"></i> <a class="link" href="mailto:ibrohim.4571@mail.com">ibrohim.4571@mail.com</a></p>
+      <p class="muted"><i class="fa-brands fa-instagram"></i> <a class="link" href="https://instagram.com/Bokiev_0255">Bokiev_0255</a></p>
+      <p class="muted"><i class="fa-brands fa-telegram"></i> <a class="link" href="https://t.me/Bokiev_0255">Bokiev_0255</a></p>
+    </section>
+
+    <footer>
+      © <span id="year"></span> MuhammadIbrohim — All rights reserved.
+    </footer>
+  </div>
+
+  <script>
+    // Tahrirlash uchun tezkor ko'rsatma:
+    // - Ismingizni, email va loyihalar tavsifini o'zgartiring
+    // - Rasm qo'shmoqchi bo'lsangiz, <div class="avatar"> joyini <img> bilan almashtiring
+    // - Faylni saqlang: muhammad_portfolio.html va brauzerda oching
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
